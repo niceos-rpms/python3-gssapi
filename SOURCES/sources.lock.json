@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "python-gssapi-1.10.1.tar.gz",
+      "gost12": "052eb4d920438314675c4ad5cf7209dd41c26cb88f9452292df6b9741f2cc438",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "python-gssapi-1.10.1.tar.gz",
+      "remote_url": "https://github.com/pythongssapi/python-gssapi/releases/download/v1.10.1/python-gssapi-1.10.1.tar.gz",
+      "sha256": "952d17bc1e2c201bbc39e3e2cd78465e42bb9477b267e2b3c3190888ad972920",
+      "size": 113109,
+      "token": "https://github.com/pythongssapi/python-gssapi/releases/download/v1.10.1/python-gssapi-1.10.1.tar.gz",
+      "wanted": "python-gssapi-1.10.1.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "python3-gssapi",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.10.1-1",
+    "name": "python3-gssapi",
+    "release": "1",
+    "version": "1.10.1"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "python3-gssapi.spec",
+    "gost12": "5addd346d285cee8fe41ddefa375215694d8741e662817d47c06e105df9df826",
+    "preprocessed_sha256": "3c645b600e6d227904d8c3affaf766136fba52a9d02ed633329df9bf6c4787d7",
+    "sha256": "27dd3d30e389b96e59354de974690240ddcd39de4155b29ce99d660a53fadb57"
+  }
+}

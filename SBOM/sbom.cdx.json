@@ -1,0 +1,134 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/pythongssapi/python-gssapi"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "ISC"
+          }
+        }
+      ],
+      "name": "python3-gssapi",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-gssapi"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.10.1-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "27dd3d30e389b96e59354de974690240ddcd39de4155b29ce99d660a53fadb57"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "e3c18e379913a509ac74085019d940a3ec2f72c2b2e5fa4de4aeca5304ffcbbf"
+        }
+      ],
+      "purl": "pkg:rpm/python3-gssapi@1.10.1-1",
+      "type": "library",
+      "version": "1.10.1-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "952d17bc1e2c201bbc39e3e2cd78465e42bb9477b267e2b3c3190888ad972920"
+        }
+      ],
+      "name": "python-gssapi-1.10.1.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/pythongssapi/python-gssapi/releases/download/v1.10.1/python-gssapi-1.10.1.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "python-gssapi-1.10.1.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "name": "python-gssapi",
+      "properties": [
+        {
+          "name": "niceos:shadow_of_rpm",
+          "value": "python3-gssapi"
+        },
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-gssapi"
+        }
+      ],
+      "purl": "pkg:pypi/python-gssapi@1.10.1",
+      "type": "library",
+      "version": "1.10.1"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/pythongssapi/python-gssapi"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "ISC"
+          }
+        }
+      ],
+      "name": "python3-gssapi",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-gssapi"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.10.1-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "27dd3d30e389b96e59354de974690240ddcd39de4155b29ce99d660a53fadb57"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "e3c18e379913a509ac74085019d940a3ec2f72c2b2e5fa4de4aeca5304ffcbbf"
+        }
+      ],
+      "purl": "pkg:rpm/python3-gssapi@1.10.1-1",
+      "type": "library",
+      "version": "1.10.1-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
